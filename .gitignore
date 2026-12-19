@@ -1,0 +1,14 @@
+# Local credentials
+.env
+.env.*
+!.env.temp
+
+# Python and Jupyter
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local IDE and OS files
+.idea/
+.DS_Store
