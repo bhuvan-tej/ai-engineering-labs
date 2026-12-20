@@ -31,6 +31,7 @@ Choose a lab under `anthropic/building-with-claude-api/`:
 - **API fundamentals (`01_accessing-claude-with-api/`):** Start with `01_requests.ipynb`, then work through conversations, system prompts, temperature, streaming, and structured data.
 - **Prompt evaluation (`02_prompt-evaluation/`):** Open `01_prompt-evals.ipynb` to build an evaluation dataset and grade outputs with Claude and code-based checks. Keep `dataset.json` fixed when comparing prompt versions.
 - **Prompt engineering (`03_prompt-engineering-techniques/`):** Open `01_prompting.ipynb` to test a parameterized prompt on generated cases. Review per-case scores and grading rationale in `output.html`, or use `output.json` for the raw results. When comparing prompt revisions, reuse `dataset.json` instead of rerunning the dataset generation cell.
+- **Tool use (`04_tool-use-with-claude/`):** Start with `01_tools_function.ipynb` to call a Python function and return its result to Claude. Continue with multi-turn tool calls, multiple tools, streamed tool inputs, text editing, and web search with citations. Run the text-editor example in a scratch copy if you want to keep the original files unchanged.
 
 From the lab directory, copy the template without replacing an existing `.env`:
 
@@ -49,26 +50,35 @@ ai-engineering-labs/
 ├── anthropic/
 │   └── building-with-claude-api/
 │       ├── 01_accessing-claude-with-api/
-│       │   ├── .env.temp                          # Local API key template
-│       │   ├── 01_requests.ipynb                  # Send a request and read the response
-│       │   ├── 02_multi-turn-conversations.ipynb  # Pass conversation history
-│       │   ├── 03_system-prompt.ipynb             # Set Claude's role and instructions
-│       │   ├── 04_temperature.ipynb               # Compare output variability
-│       │   ├── 05_response-streaming.ipynb        # Read text as it arrives
-│       │   └── 06_structured-data.ipynb           # Extract and parse JSON
+│       │   ├── .env.temp                                     # Local API key template
+│       │   ├── 01_requests.ipynb                             # Send a request and read the response
+│       │   ├── 02_multi-turn-conversations.ipynb             # Pass conversation history
+│       │   ├── 03_system-prompt.ipynb                        # Set Claude's role and instructions
+│       │   ├── 04_temperature.ipynb                          # Compare output variability
+│       │   ├── 05_response-streaming.ipynb                   # Read text as it arrives
+│       │   └── 06_structured-data.ipynb                      # Extract and parse JSON
 │       ├── 02_prompt-evaluation/
-│       │   ├── .env.temp                          # Local API key template
-│       │   ├── 01_prompt-evals.ipynb              # Score and compare prompt outputs
-│       │   └── dataset.json                       # Reusable evaluation cases
-│       └── 03_prompt-engineering-techniques/
-│           ├── .env.temp                          # Local API key template
-│           ├── 01_prompting.ipynb                 # Evaluate a parameterized prompt
-│           ├── dataset.json                       # Generated test cases
-│           ├── output.html                        # Evaluation report
-│           └── output.json                        # Raw evaluation results
+│       │   ├── .env.temp                                     # Local API key template
+│       │   ├── 01_prompt-evals.ipynb                         # Score and compare prompt outputs
+│       │   └── dataset.json                                  # Reusable evaluation cases
+│       ├── 03_prompt-engineering-techniques/
+│       │   ├── .env.temp                                     # Local API key template
+│       │   ├── 01_prompting.ipynb                            # Evaluate a parameterized prompt
+│       │   ├── dataset.json                                  # Generated test cases
+│       │   ├── output.html                                   # Evaluation report
+│       │   └── output.json                                   # Raw evaluation results
+│       └── 04_tool-use-with-claude/
+│           ├── .env.temp                                     # Local API key template
+│           ├── 01_tools_function.ipynb                       # Call a Python function
+│           ├── 02_multi-turn-conversations-with-tools.ipynb  # Return tool results across turns
+│           ├── 03_multiple-tools.ipynb                       # Combine tools in one conversation
+│           ├── 04_tool-streaming.ipynb                       # Stream tool inputs
+│           ├── 05_text_editor_tool.ipynb                     # Edit local files
+│           ├── 06_web_search.ipynb                           # Search the web and read citations
+│           └── main.py                                       # Sample file for the text editor
 ├── assets/
-│   └── logo.png                                   # README banner
-├── .gitattributes                                 # Git line-ending handling
-├── .gitignore                                     # Excludes local credentials and caches
-└── README.md                                      # Project overview and setup
+│   └── logo.png                                              # README banner
+├── .gitattributes                                            # Git line-ending handling
+├── .gitignore                                                # Excludes local credentials and caches
+└── README.md                                                 # Project overview and setup
 ```
