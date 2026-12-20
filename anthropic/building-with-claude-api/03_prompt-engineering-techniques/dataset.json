@@ -1,0 +1,50 @@
+[
+  {
+    "prompt_inputs": {
+      "height": "188 cm",
+      "weight": "68 kg",
+      "goal": "endurance",
+      "restrictions": "none"
+    },
+    "solution_criteria": [
+      "Meal plan covers all meals for one full day (breakfast, lunch, dinner, and snacks)",
+      "Emphasizes carbohydrates as primary macronutrient for sustained energy and endurance performance",
+      "Total daily caloric intake is appropriate for a tall, lightweight endurance athlete with high energy demands",
+      "Plan is presented in compact, concise format without excessive detail"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete.",
+    "scenario": "Testing with an endurance athlete (marathon runner) who is tall and lightweight with high caloric needs, requiring a meal plan that emphasizes carbohydrates and sustained energy without dietary restrictions"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178 cm",
+      "weight": "82 kg",
+      "goal": "strength and muscle gain",
+      "restrictions": "vegetarian, nut allergy"
+    },
+    "solution_criteria": [
+      "Meal plan covers all meals for one full day with specific foods and approximate portions",
+      "All meals are vegetarian with zero nut-containing ingredients or cross-contamination risks",
+      "Provides adequate protein (minimum 1.6g per kg bodyweight) from non-nut vegetarian sources",
+      "Supports strength training and muscle gain goals through caloric and macronutrient distribution"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete.",
+    "scenario": "Testing with a strength-focused athlete (weightlifter) who has multiple dietary restrictions (vegetarian + nut allergy), requiring creative protein sources and careful allergen avoidance while supporting muscle gain"
+  },
+  {
+    "prompt_inputs": {
+      "height": "162 cm",
+      "weight": "78 kg",
+      "goal": "weight loss",
+      "restrictions": "vegan"
+    },
+    "solution_criteria": [
+      "Meal plan contains exactly 3 meals for 1 day with appropriate portion sizes for caloric deficit",
+      "All meals and snacks are vegan-compliant with no animal products",
+      "Plan maintains satiety through high-fiber and protein-rich plant-based foods despite reduced calories",
+      "Meals are realistic, quick to prepare, and listed in a compact format"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete.",
+    "scenario": "Testing with a weight-loss focused athlete of shorter stature with higher body weight, requiring a caloric deficit meal plan that maintains satiety and energy levels despite reduced portions, with vegan restrictions"
+  }
+]

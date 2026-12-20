@@ -30,6 +30,7 @@ Choose a lab under `anthropic/building-with-claude-api/`:
 
 - **API fundamentals (`01_accessing-claude-with-api/`):** Start with `01_requests.ipynb`, then work through conversations, system prompts, temperature, streaming, and structured data.
 - **Prompt evaluation (`02_prompt-evaluation/`):** Open `01_prompt-evals.ipynb` to build an evaluation dataset and grade outputs with Claude and code-based checks. Keep `dataset.json` fixed when comparing prompt versions.
+- **Prompt engineering (`03_prompt-engineering-techniques/`):** Open `01_prompting.ipynb` to test a parameterized prompt on generated cases. Review per-case scores and grading rationale in `output.html`, or use `output.json` for the raw results. When comparing prompt revisions, reuse `dataset.json` instead of rerunning the dataset generation cell.
 
 From the lab directory, copy the template without replacing an existing `.env`:
 
@@ -55,10 +56,16 @@ ai-engineering-labs/
 │       │   ├── 04_temperature.ipynb               # Compare output variability
 │       │   ├── 05_response-streaming.ipynb        # Read text as it arrives
 │       │   └── 06_structured-data.ipynb           # Extract and parse JSON
-│       └── 02_prompt-evaluation/
+│       ├── 02_prompt-evaluation/
+│       │   ├── .env.temp                          # Local API key template
+│       │   ├── 01_prompt-evals.ipynb              # Score and compare prompt outputs
+│       │   └── dataset.json                       # Reusable evaluation cases
+│       └── 03_prompt-engineering-techniques/
 │           ├── .env.temp                          # Local API key template
-│           ├── 01_prompt-evals.ipynb              # Score and compare prompt outputs
-│           └── dataset.json                       # Reusable evaluation cases
+│           ├── 01_prompting.ipynb                 # Evaluate a parameterized prompt
+│           ├── dataset.json                       # Generated test cases
+│           ├── output.html                        # Evaluation report
+│           └── output.json                        # Raw evaluation results
 ├── assets/
 │   └── logo.png                                   # README banner
 ├── .gitattributes                                 # Git line-ending handling

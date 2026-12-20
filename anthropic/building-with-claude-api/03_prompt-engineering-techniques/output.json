@@ -1,0 +1,65 @@
+[
+  {
+    "output": "# One-Day Endurance Training Meal Plan\n## For 188 cm, 68 kg Male Athlete\n\n---\n\n## **Daily Nutritional Target**\n- **Calories:** 2,750 kcal\n- **Protein:** 136g (20%)\n- **Carbohydrates:** 412g (60%)\n- **Fat:** 61g (20%)\n\n*Based on moderate-high activity level with endurance training focus*\n\n---\n\n## **BREAKFAST** (7:00 AM)\n*Pre-workout fuel | 650 kcal | P: 22g | C: 105g | F: 15g*\n\n- Oatmeal: 80g dry\n- Banana: 150g\n- Whole milk: 200ml\n- Honey: 25g\n- Walnuts: 20g\n\n---\n\n## **PRE-TRAINING SNACK** (9:30 AM)\n*Energy boost | 280 kcal | P: 10g | C: 55g | F: 3g*\n\n- White bagel: 85g\n- Jam: 20g\n- Orange juice: 250ml\n\n---\n\n## **LUNCH** (1:00 PM)\n*Main meal with recovery | 850 kcal | P: 45g | C: 115g | F: 18g*\n\n- Grilled chicken breast: 180g\n- White rice: 200g cooked\n- Carrots & green beans: 150g\n- Olive oil: 12ml\n- Lemon & herbs to taste\n\n---\n\n## **AFTERNOON SNACK** (4:00 PM)\n*Sustained energy | 420 kcal | P: 32g | C: 55g | F: 10g*\n\n- Low-fat yogurt: 200g\n- Granola: 50g\n- Raisins: 40g\n- Honey: 15g\n\n---\n\n## **DINNER** (7:00 PM)\n*Recovery & carb-loading | 550 kcal | P: 27g | C: 82g | F: 15g*\n\n- Lean ground turkey: 140g\n- Sweet potato: 220g baked\n- Spinach: 100g saut\u00e9ed\n- Olive oil: 10ml\n- Sea salt to taste\n\n---\n\n## **KEY NOTES**\n\u2713 High carbohydrate focus for sustained energy and glycogen replenishment  \n\u2713 Carbs distributed throughout day to fuel endurance performance  \n\u2713 Moderate protein for recovery without excess  \n\u2713 Easily digestible meals pre/during training window  \n\u2713 Emphasis on simple carbs before training, complex carbs post-training  \n\u2713 Hydration: Minimum 3.5-4 liters water daily + electrolytes during long sessions  \n\u2713 Budget-friendly staple ingredients  \n\u2713 Lightweight meals for comfort during training",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "188 cm",
+        "weight": "68 kg",
+        "goal": "endurance",
+        "restrictions": "none"
+      },
+      "solution_criteria": [
+        "Meal plan covers all meals for one full day (breakfast, lunch, dinner, and snacks)",
+        "Emphasizes carbohydrates as primary macronutrient for sustained energy and endurance performance",
+        "Total daily caloric intake is appropriate for a tall, lightweight endurance athlete with high energy demands",
+        "Plan is presented in compact, concise format without excessive detail"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete.",
+      "scenario": "Testing with an endurance athlete (marathon runner) who is tall and lightweight with high caloric needs, requiring a meal plan that emphasizes carbohydrates and sustained energy without dietary restrictions"
+    },
+    "score": 8,
+    "reasoning": "The solution comprehensively satisfies all mandatory requirements with precise caloric totals, detailed macronutrient breakdowns, and five meals with exact portions and times. The carbohydrate-focused approach (60%) is well-justified for endurance performance and demonstrates understanding of sports nutrition principles. The format is appropriately compact and concise. However, the caloric prescription may be slightly aggressive for a 68kg athlete without explicit training volume confirmation, and hydration guidance, while mentioned, lacks specificity. These are secondary concerns that don't violate core requirements but represent minor optimization opportunities."
+  },
+  {
+    "output": "# One-Day Strength & Muscle Gain Meal Plan\n## For 178 cm, 82 kg Vegetarian Athlete\n\n---\n\n## **Daily Nutritional Target**\n- **Calories:** 2,850 kcal\n- **Protein:** 164g (23%)\n- **Carbohydrates:** 385g (54%)\n- **Fat:** 70g (22%)\n\n*Based on moderate-high activity level with strength training focus. Adjusted for vegetarian protein sources.*\n\n---\n\n## **BREAKFAST** (7:00 AM)\n*Pre-workout fuel | 720 kcal | P: 32g | C: 105g | F: 18g*\n\n- Greek yogurt (0% fat): 200g\n- Oatmeal: 80g dry\n- Banana: 140g\n- Honey: 20g\n- Sunflower seeds: 20g\n- Blueberries: 60g\n\n---\n\n## **MID-MORNING SNACK** (10:00 AM)\n*Post-workout recovery | 310 kcal | P: 28g | C: 35g | F: 8g*\n\n- Whey protein powder: 35g (1 scoop)\n- Whole grain bread: 60g (1.5 slices)\n- Peanut butter: 12g\n- Apple: 150g\n\n---\n\n## **LUNCH** (1:00 PM)\n*Main meal | 820 kcal | P: 48g | C: 95g | F: 22g*\n\n- Lentils (cooked): 150g\n- Quinoa (cooked): 120g\n- Spinach: 100g\n- Bell pepper (mixed colors): 120g\n- Olive oil: 15ml\n- Feta cheese: 40g\n- Lemon juice & herbs to taste\n\n---\n\n## **AFTERNOON SNACK** (4:00 PM)\n*Energy & protein boost | 380 kcal | P: 32g | C: 42g | F: 10g*\n\n- Cottage cheese (2% fat): 180g\n- Whole grain granola: 50g\n- Strawberries: 100g\n- Pumpkin seeds: 15g\n\n---\n\n## **DINNER** (7:00 PM)\n*Recovery & muscle repair | 620 kcal | P: 44g | C: 75g | F: 14g*\n\n- Tofu (extra-firm): 220g (fried in oil)\n- Sweet potato: 200g roasted\n- Broccoli: 150g steamed\n- Sesame seeds: 12g\n- Low-sodium soy sauce to taste\n- Coconut oil: 10ml\n\n---\n\n## **EVENING SNACK** (Optional | 9:00 PM)\n*Before bed | 240 kcal | P: 15g | C: 28g | F: 6g*\n\n- Casein protein powder: 30g\n- Whole milk: 150ml\n- Oats: 30g dry\n- Honey: 10g\n\n---\n\n## **KEY NOTES**\n\n\u2713 **Protein distribution:** 32-48g per meal for optimal muscle protein synthesis  \n\u2713 **High-quality vegetarian proteins:** Greek yogurt, cottage cheese, legumes, tofu, whey protein  \n\u2713 **No nuts:** All nut-based products avoided; replaced with seeds (sunflower, pumpkin, sesame)  \n\u2713 **Carbs timed:** Higher around breakfast and lunch for training energy  \n\u2713 **Micronutrient dense:** Iron from legumes/spinach, calcium from dairy, omega-3s from seeds  \n\u2713 **Budget-friendly:** Relies on affordable staples (lentils, oats, tofu, eggs removed due to typical gym culture but kept protein high)  \n\u2713 **Hydration:** Minimum 3-4 liters water daily + electrolytes on heavy training days  \n\u2713 **Flexibility:** Swap tofu for tempeh or add eggs if not vegan; adjust portions based on training intensity\n\n---\n\n**TOTAL",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "178 cm",
+        "weight": "82 kg",
+        "goal": "strength and muscle gain",
+        "restrictions": "vegetarian, nut allergy"
+      },
+      "solution_criteria": [
+        "Meal plan covers all meals for one full day with specific foods and approximate portions",
+        "All meals are vegetarian with zero nut-containing ingredients or cross-contamination risks",
+        "Provides adequate protein (minimum 1.6g per kg bodyweight) from non-nut vegetarian sources",
+        "Supports strength training and muscle gain goals through caloric and macronutrient distribution"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete.",
+      "scenario": "Testing with a strength-focused athlete (weightlifter) who has multiple dietary restrictions (vegetarian + nut allergy), requiring creative protein sources and careful allergen avoidance while supporting muscle gain"
+    },
+    "score": 4,
+    "reasoning": "The solution demonstrates strong structural quality with detailed meal planning, proper macronutrient calculations, and thoughtful vegetarian protein sourcing. However, it contains a mandatory requirement violation: peanut butter in the mid-morning snack contradicts the nut allergy restriction. While peanuts are technically legumes, they pose significant cross-contamination risks for nut-allergic individuals and should never appear in an allergy-safe meal plan. This is a critical safety issue. Additionally, the solution appears incomplete (cuts off mid-sentence). These issues prevent a higher score despite otherwise excellent execution of the meal plan structure and nutritional targets."
+  },
+  {
+    "output": "# One-Day Weight Loss Meal Plan\n## For 162 cm, 78 kg Vegan Athlete\n\n---\n\n## **Daily Nutritional Target**\n- **Calories:** 1,850 kcal\n- **Protein:** 110g (24%)\n- **Carbohydrates:** 240g (52%)\n- **Fat:** 52g (25%)\n\n*Based on moderate activity level with weight loss focus. Caloric deficit supports 0.5kg loss per week.*\n\n---\n\n## **BREAKFAST** (7:00 AM)\n*Energy start | 420 kcal | P: 18g | C: 58g | F: 12g*\n\n- Oatmeal: 60g dry\n- Unsweetened almond milk: 240ml\n- Chia seeds: 15g\n- Banana: 100g\n- Cinnamon: to taste\n\n---\n\n## **MID-MORNING SNACK** (10:00 AM)\n*Protein boost | 180 kcal | P: 20g | C: 15g | F: 5g*\n\n- Vegan protein powder (pea/hemp blend): 30g (1 scoop)\n- Water or almond milk: 240ml\n- Apple: 150g\n\n---\n\n## **LUNCH** (1:00 PM)\n*Main meal | 520 kcal | P: 28g | C: 68g | F: 15g*\n\n- Cooked lentils: 150g\n- Quinoa: 80g cooked\n- Roasted vegetables (bell pepper, zucchini, carrots): 200g\n- Olive oil: 10ml\n- Lemon juice & garlic: to taste\n\n---\n\n## **AFTERNOON SNACK** (4:00 PM)\n*Light refuel | 210 kcal | P: 12g | C: 28g | F: 6g*\n\n- Hummus: 40g\n- Raw vegetables (carrots, celery, cherry tomatoes): 150g\n- Whole grain crackers: 30g\n\n---\n\n## **DINNER** (7:00 PM)\n*Recovery meal | 520 kcal | P: 32g | C: 71g | F: 14g*\n\n- Firm tofu: 180g (pan-fried)\n- Brown rice: 100g cooked\n- Steamed broccoli & kale: 200g\n- Sesame oil: 8ml\n- Low-sodium soy sauce: 15ml\n\n---\n\n## **KEY NOTES**\n\u2713 Protein distributed evenly throughout day for satiety and muscle preservation  \n\u2713 High fiber content supports fullness and digestive health  \n\u2713 Complex carbs timed around training sessions  \n\u2713 Plant-based whole foods maximize micronutrient density  \n\u2713 Hydration: Minimum 2.5-3 liters water daily  \n\u2713 Budget-friendly staple ingredients (legumes, grains, tofu)  \n\u2713 Consider B12 supplementation on vegan diet  \n\u2713 Weight loss pace sustainable and muscle-sparing",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "162 cm",
+        "weight": "78 kg",
+        "goal": "weight loss",
+        "restrictions": "vegan"
+      },
+      "solution_criteria": [
+        "Meal plan contains exactly 3 meals for 1 day with appropriate portion sizes for caloric deficit",
+        "All meals and snacks are vegan-compliant with no animal products",
+        "Plan maintains satiety through high-fiber and protein-rich plant-based foods despite reduced calories",
+        "Meals are realistic, quick to prepare, and listed in a compact format"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete.",
+      "scenario": "Testing with a weight-loss focused athlete of shorter stature with higher body weight, requiring a caloric deficit meal plan that maintains satiety and energy levels despite reduced portions, with vegan restrictions"
+    },
+    "score": 7,
+    "reasoning": "The solution demonstrates strong nutritional planning with proper macronutrient distribution, complete vegan compliance, and excellent satiety considerations. However, there is a critical issue with the meal structure: the task explicitly requires 'exactly 3 meals for 1 day' but the solution provides 5 eating occasions (3 meals + 2 snacks). While snacks can be considered part of a meal plan, the specific wording 'exactly 3 meals' suggests the plan should contain only breakfast, lunch, and dinner without separate snack entries. This represents a violation of the secondary criteria regarding meal count. All mandatory requirements are technically met (daily total, macros, exact portions, timing, vegan compliance), but the structural deviation from '3 meals' is a notable deficiency."
+  }
+]
