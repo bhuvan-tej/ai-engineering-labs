@@ -32,6 +32,7 @@ Choose a lab under `anthropic/building-with-claude-api/`:
 - **Prompt evaluation (`02_prompt-evaluation/`):** Open `01_prompt-evals.ipynb` to build an evaluation dataset and grade outputs with Claude and code-based checks. Keep `dataset.json` fixed when comparing prompt versions.
 - **Prompt engineering (`03_prompt-engineering-techniques/`):** Open `01_prompting.ipynb` to test a parameterized prompt on generated cases. Review per-case scores and grading rationale in `output.html`, or use `output.json` for the raw results. When comparing prompt revisions, reuse `dataset.json` instead of rerunning the dataset generation cell.
 - **Tool use (`04_tool-use-with-claude/`):** Start with `01_tools_function.ipynb` to call a Python function and return its result to Claude. Continue with multi-turn tool calls, multiple tools, streamed tool inputs, text editing, and web search with citations. Run the text-editor example in a scratch copy if you want to keep the original files unchanged.
+- **RAG and agentic search (`05_rag-and agentic-search/`):** Work through chunking, embeddings, vector databases, BM25, and hybrid retrieval with the notebooks in this directory.
 
 From the lab directory, copy the template without replacing an existing `.env`:
 
@@ -67,15 +68,23 @@ ai-engineering-labs/
 │       │   ├── dataset.json                                  # Generated test cases
 │       │   ├── output.html                                   # Evaluation report
 │       │   └── output.json                                   # Raw evaluation results
-│       └── 04_tool-use-with-claude/
+│       ├── 04_tool-use-with-claude/
+│       │   ├── .env.temp                                     # Local API key template
+│       │   ├── 01_tools_function.ipynb                       # Call a Python function
+│       │   ├── 02_multi-turn-conversations-with-tools.ipynb  # Return tool results across turns
+│       │   ├── 03_multiple-tools.ipynb                       # Combine tools in one conversation
+│       │   ├── 04_tool-streaming.ipynb                       # Stream tool inputs
+│       │   ├── 05_text_editor_tool.ipynb                     # Edit local files
+│       │   ├── 06_web_search.ipynb                           # Search the web and read citations
+│       │   └── main.py                                       # Sample file for the text editor
+│       └── 05_rag-and agentic-search/
 │           ├── .env.temp                                     # Local API key template
-│           ├── 01_tools_function.ipynb                       # Call a Python function
-│           ├── 02_multi-turn-conversations-with-tools.ipynb  # Return tool results across turns
-│           ├── 03_multiple-tools.ipynb                       # Combine tools in one conversation
-│           ├── 04_tool-streaming.ipynb                       # Stream tool inputs
-│           ├── 05_text_editor_tool.ipynb                     # Edit local files
-│           ├── 06_web_search.ipynb                           # Search the web and read citations
-│           └── main.py                                       # Sample file for the text editor
+│           ├── 01_chunking.ipynb                             # Split documents into chunks
+│           ├── 02_embeddings.ipynb                           # Generate document embeddings
+│           ├── 03_vectordb.ipynb                             # Store and retrieve vectors
+│           ├── 004_bm25.ipynb                                # Retrieve documents with BM25
+│           ├── 05_hybrid.ipynb                               # Combine retrieval strategies
+│           └── report.md                                     # RAG experiment report
 ├── assets/
 │   └── logo.png                                              # README banner
 ├── .gitattributes                                            # Git line-ending handling
